@@ -2,8 +2,8 @@
   "schema": 1,
   "package": "py.com.nex.vendas",
   "channel": "internal-testing",
-  "version": "1.0.152",
-  "versionCode": 20300,
-  "publishedAt": "2026-11-21T15:30:53.271918+00:00",
+  "version": "1.0.153",
+  "versionCode": 20301,
+  "publishedAt": "2026-11-28T21:25:45.001299+00:00",
   "storeUrl": "https://play.google.com/store/apps/details?id=py.com.nex.vendas"
 }
