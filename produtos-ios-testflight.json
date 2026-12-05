@@ -3,12 +3,12 @@
   "bundle_id": "py.com.nex.produtos",
   "channel": "testflight-external",
   "release": {
-    "version": "1.24.3",
+    "version": "1.28.4",
     "build": "2",
     "minimum_os": "18.0",
-    "uploaded_at": "2026-12-03T11:54:33Z",
-    "expires_at": "2027-03-02T11:54:33Z",
-    "published_at": "2026-12-03T20:11:42Z",
+    "uploaded_at": "2026-12-04T18:34:09Z",
+    "expires_at": "2027-03-03T18:34:09Z",
+    "published_at": "2026-12-05T16:03:00Z",
     "url": "https://testflight.apple.com/join/MbeZubKd"
   }
 }
